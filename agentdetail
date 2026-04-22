@@ -1,0 +1,24 @@
+Agent Details:                                                                                                                                         │
+│ Agent Name: agentcore_lang_rutine                                                                                                                      │
+│ Agent ARN: arn:aws:bedrock-agentcore:us-east-1:508471419689:runtime/agentcore_lang_rutine-hMwJBXHP40                                                   │
+│ Deployment Type: Direct Code Deploy                                                                                                                    │
+│                                                                                                                                                        │
+│ 📦 Code package deployed to Bedrock AgentCore                                                                                                          │
+│                                                                                                                                                        │
+│ Next Steps:                                                                                                                                            │
+│    agentcore status                                                                                                                                    │
+│    agentcore invoke '{"prompt": "Hello"}'                                                                                                              │
+│                                                                                                                                                        │
+│ 📋 CloudWatch Logs:                                                                                                                                    │
+│    /aws/bedrock-agentcore/runtimes/agentcore_lang_rutine-hMwJBXHP40-DEFAULT --log-stream-name-prefix "2026/04/18/[runtime-logs"                        │
+│    /aws/bedrock-agentcore/runtimes/agentcore_lang_rutine-hMwJBXHP40-DEFAULT --log-stream-names "otel-rt-logs"                                          │
+│                                                                                                                                                        │
+│ 🔍 GenAI Observability Dashboard:                                                                                                                      │
+│    https://console.aws.amazon.com/cloudwatch/home?region=us-east-1#gen-ai-observability/agent-core                                                     │
+│                                                                                                                                                        │
+│ ⏱️  Note: Observability data may take up to 10 minutes to appear after first launch                                                                    │
+│                                                                                                                                                        │
+│ 💡 Tail logs with:                                                                                                                                     │
+│    aws logs tail /aws/bedrock-agentcore/runtimes/agentcore_lang_rutine-hMwJBXHP40-DEFAULT --log-stream-name-prefix "2026/04/18/[runtime-logs" --follow │
+│    aws logs tail /aws/bedrock-agentcore/runtimes/agentcore_lang_rutine-hMwJBXHP40-DEFAULT --log-stream-name-prefix "2026/04/18/[runtime-logs" --since  │
+│ 1h                                                                                                       
